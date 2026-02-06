@@ -35,30 +35,39 @@ export function AboutPage({
   imageProps = {},
   teamProps = {},
 }) {
+  const borderColor = 'rgba(255, 255, 255, 0.12)';
+
   return (
     <Box sx={{ backgroundColor: '#1a1a1a', minHeight: '100vh' }}>
-      <PageContainer disableGutters>
-        <LineGrid borderColor="rgba(255, 255, 255, 0.12)">
-          <AboutIntro
-            title={aboutIntro.title}
-            subtitle={aboutIntro.subtitle}
-            body={aboutIntro.body}
-            {...introProps}
-          />
+      {/* Intro 섹션 - 최대 1600px */}
+      <Box sx={{ maxWidth: 1600, mx: 'auto' }}>
+        <AboutIntro
+          title={aboutIntro.title}
+          subtitle={aboutIntro.subtitle}
+          body={aboutIntro.body}
+          {...introProps}
+        />
+      </Box>
 
-          <AboutImage
-            images={aboutImages.images}
-            caption={aboutImages.caption}
-            {...imageProps}
-          />
+      {/* 구분선 */}
+      <Box sx={{ height: '1px', backgroundColor: borderColor }} />
 
-          <AboutTeam
-            ceo={aboutCeo}
-            members={aboutMembers}
-            {...teamProps}
-          />
-        </LineGrid>
-      </PageContainer>
+      {/* 이미지 섹션 - 전체 너비 */}
+      <AboutImage
+        images={aboutImages.images}
+        caption={aboutImages.caption}
+        {...imageProps}
+      />
+
+      {/* 구분선 */}
+      <Box sx={{ height: '1px', backgroundColor: borderColor }} />
+
+      {/* Team 섹션 - 최대 1600px */}
+      <AboutTeam
+        ceo={aboutCeo}
+        members={aboutMembers}
+        {...teamProps}
+      />
     </Box>
   );
 }

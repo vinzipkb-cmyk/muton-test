@@ -37,7 +37,7 @@ export function AboutIntro({
       component="section"
       sx={{
         backgroundColor: '#1a1a1a',
-        px: { xs: 3, md: 6, lg: 8 },
+        pl: { xs: 3, md: '100px' },
         py: { xs: 6, md: 10 },
         ...sx,
       }}
@@ -70,7 +70,7 @@ export function AboutIntro({
       )}
 
       {/* 본문 단락 */}
-      <Box sx={{ maxWidth: 800 }}>
+      <Box sx={{ maxWidth: 1600 }}>
         {paragraphs.map((paragraph, index) => (
           <Typography
             key={index}

@@ -1,0 +1,44 @@
+# [UI Component: Brand Intro Section]
+
+## Layout Structure
+- **Container**: width 100%, max-width 1440px, center aligned.
+- **Header**: Navigation items right-aligned, uppercase, 12px font size.
+- **Section Title**: "ABOUT" in uppercase, bold, 32px+, margin-bottom 40px.
+
+## Content Blocks
+### Block 1: Philosophy Text
+- **Style**: Text-align left, font-size 16px, line-height 1.8.
+- **Content**:
+  "우리는 묵묵히 공간과 함께 존재 합니다.
+  건축이 숨 쉬는 방식에 우리는 손끝의 정밀함으로 응답합니다.
+  공간 속에 침묵으로 존재하며 말을 더하기 보다 듣는 것에 시간을 들입니다. 
+  기능은 설계의 논리를 따르고, 감각은 건축의 온도를 닮을 수 있도록 설계 합니다. 
+  가구는 더 이상 우리 삶속에 가구로만 존재 하지 않습니다. 
+  삶 속에서 기능과 디자인을 넘어 감각으로 메세지를 전합니다.
+  
+  건축과 공간 속에서 단순히 선을 맞추는 것을 넘어 그 안에 숨겨진 감각의 언어를 포착해 
+  M U T O N은 내면의 울림을 표현합니다. 건축적 음영과 감각의 조화로 공간의 문장을 완성합니다."
+
+---
+
+### Block 2: Hero Visual
+- **Element**: Full-width or Grid-contained Image.
+- **Visual Note**: Minimalist architectural interior, focus on texture and light.
+
+---
+
+### Block 3: Detail Narrative
+- **Style**: Subtle font weight, emphasizing "Context over Form".
+- **Content**:
+  "형태보다 맥락을, 기능보다 감각을 설계 합니다.
+  그러기 위해 우리는 하나의 서랍, 경첩도 건축적 맥락 속에 존재 할 수 있길, 
+  표면 너머의 깊이가 존재 하길"
+
+---
+
+### Block 4: Team Section (The Human Element)
+- **Header**: "TEAM" (Uppercase, Wide spacing).
+- **CEO Layout**: Large portrait (Left) + Philosophy Quote (Right).
+  - *Quote*: "본능 적이고 지적인 작업 / 가구를 디자인하고 공간에 구축해 온 삶"
+  - *Sub-text*: "인간이 자신에게 유리한 편견으로 부터 자유로워져서... (중략) -스크루테이프의 편지.P85"
+- **Grid**: 4-column square grid for team members (Black & White portraits).

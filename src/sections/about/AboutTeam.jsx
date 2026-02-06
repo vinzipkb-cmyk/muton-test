@@ -27,7 +27,7 @@ import { SplitScreen } from '../../components/layout/SplitScreen';
  * />
  */
 export function AboutTeam({
-  title = 'TEAM',
+  title = 'PARTNER',
   ceo = {},
   members = [],
   sx,
@@ -152,7 +152,7 @@ export function AboutTeam({
       }}
     >
       {/* 타이틀 */}
-      <Box sx={{ px: { xs: 3, md: 6, lg: 8 }, pt: { xs: 6, md: 8 }, pb: { xs: 4, md: 6 } }}>
+      <Box sx={{ maxWidth: 1600, mx: 'auto', pl: { xs: 3, md: '100px' }, pt: { xs: 6, md: 8 }, pb: { xs: 4, md: 6 } }}>
         <Typography
           variant="h4"
           sx={{
@@ -167,14 +167,16 @@ export function AboutTeam({
       </Box>
 
       {/* CEO 소개 */}
-      <SplitScreen
-        left={ceoPortrait}
-        right={ceoText}
-        ratio="50:50"
-        stackAt="md"
-        gap={0}
-        sx={{ backgroundColor: '#1a1a1a' }}
-      />
+      <Box sx={{ maxWidth: 1600, mx: 'auto', pl: { xs: 3, md: '100px' } }}>
+        <SplitScreen
+          left={ceoPortrait}
+          right={ceoText}
+          ratio="50:50"
+          stackAt="md"
+          gap={0}
+          sx={{ backgroundColor: '#1a1a1a' }}
+        />
+      </Box>
 
       {/* 구분선 */}
       <Divider sx={{ borderColor: 'rgba(255, 255, 255, 0.12)' }} />
@@ -182,10 +184,12 @@ export function AboutTeam({
       {/* 멤버 그리드 */}
       <Box
         sx={{
+          maxWidth: 1600,
+          mx: 'auto',
+          pl: { xs: 3, md: '100px' },
           display: 'grid',
           gridTemplateColumns: { xs: 'repeat(2, 1fr)', md: 'repeat(4, 1fr)' },
           gap: { xs: 2, md: 3 },
-          px: { xs: 3, md: 6, lg: 8 },
           py: { xs: 4, md: 6 },
         }}
       >

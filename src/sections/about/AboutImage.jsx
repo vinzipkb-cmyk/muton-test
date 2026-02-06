@@ -66,7 +66,7 @@ export function AboutImage({
               alt={image.alt || ''}
               sx={{
                 width: '100%',
-                aspectRatio,
+                maxHeight: '65vh',
                 objectFit: 'cover',
                 display: 'block',
               }}
@@ -80,7 +80,9 @@ export function AboutImage({
         <Box
           sx={{
             backgroundColor: '#1a1a1a',
-            px: { xs: 3, md: 6, lg: 8 },
+            maxWidth: 1600,
+            mx: 'auto',
+            pl: { xs: 3, md: '100px' },
             py: { xs: 4, md: 5 },
           }}
         >

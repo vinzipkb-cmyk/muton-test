@@ -6,26 +6,27 @@
  */
 
 // 인테리어 이미지
-import interiorImage1 from '../assets/content-img/Backgraund-1.png';
-import interiorImage2 from '../assets/content-img/Backgraund-2.png';
+import interiorImage1 from '../assets/about-set/topimg_01.jpg';
+import interiorImage2 from '../assets/about-set/sub-0.png';
 
 // 팀 포트레이트
-import ceoPortrait from '../assets/content-img/Rectangle 5-1.png';
-import member1 from '../assets/content-img/Rectangle 16.png';
-import member2 from '../assets/content-img/Rectangle 16-1.png';
-import member3 from '../assets/content-img/Rectangle 17.png';
-import member4 from '../assets/content-img/Rectangle 18.png';
-import member5 from '../assets/content-img/Rectangle 19.png';
-import member6 from '../assets/content-img/Rectangle 11.png';
-import member7 from '../assets/content-img/Rectangle 8.png';
+import ceoPortrait from '../assets/about-set/CEO-main-1.png';
+import member1 from '../assets/about-set/sub-1.png';
+import member2 from '../assets/about-set/sub-2.png';
+import member3 from '../assets/about-set/sub-3.png';
+import member4 from '../assets/about-set/sub-4.png';
+import member5 from '../assets/about-set/sub-5.png';
+import member6 from '../assets/about-set/sub-6.png';
+import member7 from '../assets/about-set/sub-7.png';
 
 /** 브랜드 소개 데이터 */
 export const aboutIntro = {
   title: 'ABOUT',
-  subtitle: '우리는 목재의 공간과 함께 존재 합니다.',
+  subtitle: '우리는 묵묵히 공간과 함께 존재 합니다.',
   body: [
-    '건축과 삶 위의 양식에 따라는 소재의 형질적으로 조합하여 공간을 구성합니다. 건축 속 하나의 가구와 그 안에 숨겨진 감각의 언어를 표현해 MUTON은 내면의 발걸음을 표현해 보여줍니다. 건축적 결과와 같이 조화 공간의 문장을 완성합니다.',
-    '건축과 공간 속에서 감각이 살을 빚는다는 것을 넘어 그 안에 숨겨진 감각의 언어를 표현해 MUTON은 내면의 발걸음을 표현해 보여줍니다. 건축적 결과와 같이 조화 공간의 문장을 완성합니다.',
+    '건축이 숨 쉬는 방식에 우리는 손끝의 정밀함으로 응답합니다.',
+    '공간 속에 침묵으로 존재하며 말을 더하기 보다 듣는 것에 시간을 들입니다. 기능은 설계의 논리를 따르고, 감각은 건축의 온도를 닮을 수 있도록 설계 합니다. 가구는 더 이상 우리 삶속에 가구로만 존재 하지 않습니다. 삶 속에서 기능과 디자인을 넘어 감각으로 메세지를 전합니다.',
+    '건축과 공간 속에서 단순히 선을 맞추는 것을 넘어 그 안에 숨겨진 감각의 언어를 포착해 M U T O N은 내면의 울림을 표현합니다. 건축적 음영과 감각의 조화로 공간의 문장을 완성합니다.',
   ],
 };
 
@@ -33,11 +34,10 @@ export const aboutIntro = {
 export const aboutImages = {
   images: [
     { src: interiorImage1, alt: '주방 캐비닛 디테일' },
-    { src: interiorImage2, alt: '주방 공간 전경' },
   ],
   caption: [
     '형태보다 맥락을. 기능보다 감각을 설계 합니다.',
-    '그러기 위해 우리는 하나의 서랍, 경첩도 건축적 맥락 속에 존재 할 수 있길. 표면 너머의 깊이가 존재 하길',
+    '그러기 위해 우리는 하나의 서랍, 경첩도 건축적 맥락 속에 존재 할 수 있길, 표면 너머의 깊이가 존재 할 수 있게 관찰하고 듣습니다.',
   ],
 };
 
